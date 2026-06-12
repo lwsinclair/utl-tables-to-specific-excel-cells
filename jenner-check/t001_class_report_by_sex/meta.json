@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_class_report_by_sex",
+  "source_file": "utl-tables-to-specific-excel-cells.sas",
+  "source_blob_sha": "upstream",
+  "source_commit": "84e979a",
+  "tier": "real_data",
+  "notes": "Solution A logic from repo: two PROC REPORT runs stacking male and female subsets of sashelp.class. ODS EXCEL wrapper discarded (not supported); WHERE clause moved to WHERE statement (WHERE= dataset option has known behavior difference in Jenner)."
+}

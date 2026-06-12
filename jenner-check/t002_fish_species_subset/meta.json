@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_fish_species_subset",
+  "source_file": "utl-tables-to-specific-excel-cells.sas",
+  "source_blob_sha": "upstream",
+  "source_commit": "84e979aaeb220f3554fa29930b40b64d0e74fcf2",
+  "tier": "mock_data",
+  "notes": "Solution B data prep: DATA step filtering fish data to four species (Parkki, Pike, Smelt, Whitefish) before R XLConnect grid placement. sashelp.fish replaced with inline DATALINES mock (same structure). R code discarded."
+}

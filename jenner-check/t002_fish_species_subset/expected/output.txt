@@ -1,0 +1,16 @@
+                                      Fish species selected for Excel grid layout                                       
+
+  Obs    SPECIES  WEIGHT  HEIGHT  WIDTH
+    1  Parkki        200    28.6    9.1
+    2  Parkki        300    37.5     11
+    3  Parkki        150    24.1    7.8
+    4  Pike          700    59.3      8
+    5  Pike          900    64.5      9
+    6  Pike         1100    71.2   10.2
+    7  Smelt         9.8    11.5    1.4
+    8  Smelt        10.5    12.3    1.5
+    9  Smelt          11      13    1.6
+   10  Whitefish     270    32.5    8.9
+   11  Whitefish     300      35    9.3
+   12  Whitefish     350      38   10.1
+
